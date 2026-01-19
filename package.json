@@ -1,0 +1,13 @@
+{
+  "name": "mr-d-xnt-zidii",
+  "version": "1.0.0",
+  "description": "My first official test bot",
+  "main": "index.js",
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}
